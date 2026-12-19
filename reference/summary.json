@@ -1,0 +1,234 @@
+{
+  "version": "7.5",
+  "args": {
+    "data_dir": "data",
+    "out_dir": "training_output",
+    "include_squares": 1,
+    "include_rectangles": 1,
+    "field_dir": "map",
+    "use_field_prior": 0,
+    "fixed_topk_json": "selected_topk_freqs.json",
+    "init_checkpoint": "none",
+    "val_fraction": 0.2,
+    "seed": 42,
+    "epochs": 400,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "encoder_lr": 2e-05,
+    "head_lr": 0.0003,
+    "weight_decay": 0.0005,
+    "patience": 45,
+    "source_balance": 1,
+    "boundary_weight": 0.5,
+    "length_under_weight": 2.0,
+    "length_over_weight": 0.7,
+    "length_param_weight": 0.9,
+    "w_mask_bce": 0.5,
+    "w_mask_dice": 0.5,
+    "w_param": 0.7,
+    "w_boundary": 2.0,
+    "w_region_u": 0.5,
+    "w_edge_anchor": 0.4,
+    "w_snap_param": 0.12,
+    "w_snap_mask": 0.04,
+    "w_neural_route": 0.3,
+    "plot_max_samples": 0,
+    "label_smoothing": 0.05,
+    "lr_patience": 15,
+    "lr_factor": 0.5,
+    "position_mode": "regional",
+    "train_route": "true",
+    "route_mode": "dual",
+    "edge_threshold": 0.5,
+    "square_files": [
+      "data/0606_S11.csv",
+      "data/0606_S21.csv",
+      "data/0606_S22.csv",
+      "data/0707_S11.csv",
+      "data/0707_S21.csv",
+      "data/0707_S22.csv",
+      "data/0808_S11.csv",
+      "data/0808_S21.csv",
+      "data/0808_S22.csv",
+      "data/0909_S11.csv",
+      "data/0909_S21.csv",
+      "data/0909_S22.csv",
+      "data/1010_S11.csv",
+      "data/1010_S21.csv",
+      "data/1010_S22.csv"
+    ],
+    "split_source": "V7.5 fixed intervals embedded in fixed_split",
+    "loaded_checkpoint": null
+  },
+  "best_checkpoints": {
+    "val_loss": {
+      "epoch": 41,
+      "metric": "loss",
+      "value": 0.6232855493204511
+    },
+    "both_accuracy": {
+      "epoch": 31,
+      "metric": "ref_both_le_0p1",
+      "value": 0.8333333333333334
+    },
+    "exact": {
+      "epoch": 69,
+      "metric": "ref_both_exact",
+      "value": 0.3129251700680272
+    },
+    "boundary_mae": {
+      "epoch": 73,
+      "metric": "ref_boundary_abs",
+      "value": 0.08146259567009755
+    },
+    "iou": {
+      "epoch": 31,
+      "metric": "ref_x_iou",
+      "value": 0.8192986438128501
+    },
+    "model": {
+      "epoch": 31,
+      "metric": "score",
+      "value": 1.1523598591144837
+    }
+  },
+  "lda_rule": "V1 S11/S22 17-20 GHz",
+  "lda_oof": "5 grouped by interval",
+  "architecture": "mixed-fixed-y-original-lda-v7.5",
+  "fixed_y_mm": 1.2,
+  "n_all": 1464,
+  "n_train": 1170,
+  "n_valid": 294,
+  "heldout_x_left_mm": [
+    0.4,
+    1.5,
+    1.7
+  ],
+  "left_interval_split": {
+    "0.0": {
+      "train": {
+        "n": 50,
+        "x_right_mm": [
+          0.5,
+          0.7,
+          0.8,
+          0.9
+        ]
+      },
+      "valid": {
+        "n": 28,
+        "x_right_mm": [
+          0.6,
+          1.0
+        ]
+      }
+    },
+    "0.1": {
+      "train": {
+        "n": 53,
+        "x_right_mm": [
+          0.7,
+          0.9,
+          1.0,
+          1.1
+        ]
+      },
+      "valid": {
+        "n": 25,
+        "x_right_mm": [
+          0.6,
+          0.8
+        ]
+      }
+    },
+    "0.2": {
+      "train": {
+        "n": 53,
+        "x_right_mm": [
+          0.7,
+          0.8,
+          0.9,
+          1.2
+        ]
+      },
+      "valid": {
+        "n": 25,
+        "x_right_mm": [
+          1.0,
+          1.1
+        ]
+      }
+    }
+  },
+  "route_counts": {
+    "train": {
+      "LEFT": 156,
+      "CENTER": 858,
+      "RIGHT": 156
+    },
+    "valid": {
+      "LEFT": 78,
+      "CENTER": 138,
+      "RIGHT": 78
+    }
+  },
+  "postprocessing": "independent_boundary_rounding_0.1mm",
+  "source_counts": {
+    "0606": 136,
+    "0707": 114,
+    "0808": 90,
+    "0909": 68,
+    "1010": 48,
+    "rect0608": 100,
+    "rect0806": 126,
+    "rect0709": 76,
+    "rect0907": 100,
+    "rect0810": 54,
+    "rect1008": 80,
+    "rect0505": 168,
+    "rect0506": 144,
+    "rect0605": 160
+  },
+  "validation": {
+    "loss": 0.6288249332766345,
+    "bce": 0.2551852683631741,
+    "dice": 0.14934504832945714,
+    "param": 0.07150991207786969,
+    "edges": 0.06756056614574932,
+    "region_u": 0.18794667153131395,
+    "edge_anchor": 0.0794878360361625,
+    "snap_param": 0.0008011267838847577,
+    "snap_mask": 0.5180733175504775,
+    "neural_route": 0.31598055362701416,
+    "n": 294,
+    "raw_x_iou": 0.8022366681155335,
+    "raw_left_abs": 0.08790759872296686,
+    "raw_right_abs": 0.08790023513391715,
+    "raw_boundary_abs": 0.087903916928442,
+    "raw_center_abs": 0.07863453846998184,
+    "raw_length_abs": 0.0675083214375919,
+    "raw_left_le_0p1": 0.7619047619047619,
+    "raw_right_le_0p1": 0.7721088435374149,
+    "raw_both_le_0p1": 0.6428571428571429,
+    "raw_both_exact": 0.0,
+    "ref_x_iou": 0.8192986438128501,
+    "ref_left_abs": 0.08367347320427702,
+    "ref_right_abs": 0.07959185125065496,
+    "ref_boundary_abs": 0.08163266222746599,
+    "ref_center_abs": 0.07755102330476653,
+    "ref_length_abs": 0.06666668087345402,
+    "ref_left_le_0p1": 0.8843537414965986,
+    "ref_right_le_0p1": 0.8741496598639455,
+    "ref_both_le_0p1": 0.8333333333333334,
+    "ref_both_exact": 0.2925170068027211,
+    "lda_route_acc": 0.9387755102040817,
+    "neural_route_acc": 0.9319727891156463,
+    "final_route_acc": 0.9387755102040817,
+    "u_abs_error": 0.1498554325947652,
+    "route_confidence_mean": 0.9933812715569321,
+    "route_conflict_rate": 0.0,
+    "lda_route_acc_center": 1.0,
+    "lda_route_acc_left": 0.8846153846153846,
+    "lda_route_acc_right": 0.8846153846153846
+  }
+}

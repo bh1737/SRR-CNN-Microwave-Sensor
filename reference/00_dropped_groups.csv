@@ -1,0 +1,10 @@
+﻿file,source,dx,dy,reason
+0606_S21.csv+0606_S11.csv+0606_S22.csv,0606,-0.5,0.6,nonfinite
+0606_S21.csv+0606_S11.csv+0606_S22.csv,0606,0.2,0.0,nonfinite
+0606_S21.csv+0606_S11.csv+0606_S22.csv,0606,0.3,0.3,nonfinite
+0606_S21.csv+0606_S11.csv+0606_S22.csv,0606,0.3,0.5,nonfinite
+0907.csv+0907_S11.csv+0907_S22.csv,0907,0.2,0.3,nonfinite
+0907.csv+0907_S11.csv+0907_S22.csv,0907,0.3,0.3,nonfinite
+0506_S21.csv+0506_S11.csv+0506_S22.csv,0506,-0.2,0.4,nonfinite
+0506_S21.csv+0506_S11.csv+0506_S22.csv,0506,-0.2,0.5,nonfinite
+0506_S21.csv+0506_S11.csv+0506_S22.csv,0506,-0.2,0.6,nonfinite
